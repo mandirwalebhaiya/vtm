@@ -8,11 +8,11 @@ const NAV_LINKS = [
   { label: "Home",       href: "/" },
   // { label: "Corian-Mandirs",    href: "/corian-mandir-designs" },
   // { label: "Wooden-Mandirs",    href: "/wooden-mandir-designs" },
-  { label: "Products",   href: "/products" },
-  { label: "Temple Shop",    href: "/corian-mandir-shop-in-kirti-nagar" },
-  { label: "Corian-Mandirs",    href: "/corian-mandir-designs" },
+  { label: "Gallery",   href: "/gallery" },
+  { label: "Kirti Nagar Shop",    href: "/corian-mandir-shop-in-kirti-nagar" },
+  // { label: "Corian-Mandirs",    href: "/corian-mandir-designs" },
   { label: "About Us",   href: "/about" },
-  { label: "Contact",    href: "/contact" },
+  // { label: "Contact",    href: "/contact" },
 ];
 
 export default function Navbar() {
@@ -48,7 +48,7 @@ export default function Navbar() {
           <span className="text-2xl group-hover:scale-110 transition-transform duration-300">🛕</span>
           <div className="flex flex-col leading-none">
             <span className="font-display text-xl font-semibold text-[#1a0e00] tracking-tight">
-              Vaishno Temple
+              Corian Mandir Gallery
             </span>
             <span className="font-body text-[10px] text-[#f97d08] tracking-[0.2em] uppercase">
               vaishnotemple.in

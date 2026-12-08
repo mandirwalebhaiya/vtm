@@ -1,3 +1,4 @@
+import Image from "next/image";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
 
@@ -21,13 +22,17 @@ export default function AboutSection() {
                 <div className="absolute w-4/5 h-4/5 mandala-ring opacity-20" />
                 <div className="absolute w-3/5 h-3/5 mandala-ring opacity-30" />
               </div>
-              {/* Center temple icon */}
+              {/* Featured home installation */}
               <div className="absolute inset-0 flex items-center justify-center">
-                <div className="relative">
-                  <div className="absolute -inset-8 bg-[#f97d08]/10 blur-2xl rounded-full" />
-                  <span className="relative text-[8rem] leading-none block animate-glow-pulse">
-                    🛕
-                  </span>
+                <div className="absolute h-4/5 w-4/5 rounded-full bg-[#f97d08]/10 blur-2xl" />
+                <div className="relative h-[84%] w-[72%] overflow-hidden rounded-sm border-4 border-white shadow-[0_16px_48px_rgba(26,14,0,0.2)]">
+                  <Image
+                    src="/gallery/about.webp"
+                    alt="Custom white mandir installation in a home"
+                    fill
+                    sizes="(max-width: 1023px) 70vw, 35vw"
+                    className="object-cover"
+                  />
                 </div>
               </div>
               {/* Corner accents */}

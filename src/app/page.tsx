@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import NewHero      from "@/components/sections/NewHero";
 import HeroSection      from "@/components/sections/HeroSection";
+import HomeGallerySection from "@/components/sections/HomeGallerySection";
+import GoogleReviewsSection from "@/components/sections/GoogleReviewsSection";
 import AboutSection     from "@/components/sections/AboutSection";
 import CategoriesSection from "@/components/sections/CategoriesSection";
 import WhyUsSection     from "@/components/sections/WhyUsSection";
@@ -71,9 +74,12 @@ export default function HomePage() {
       />
 
       {/* Page Sections */}
-      <HeroSection />
+      {/* <HeroSection /> */}
+      <NewHero />
+      <HomeGallerySection />
+      <GoogleReviewsSection />
       <AboutSection />
-      <CategoriesSection />
+      {/* <CategoriesSection /> */}
       <WhyUsSection />
       <CTASection />
     </>
