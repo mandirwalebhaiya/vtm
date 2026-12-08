@@ -76,7 +76,7 @@ export default function NewHero() {
             style={{ transform: "perspective(1200px) rotateY(-8deg) rotateX(2deg)" }}
           >
             <img
-              src="/gallery/Home_6.png"
+              src="/gallery/Home_5.png"
               alt="Handcrafted white mandir with ornate pillars and warm golden lighting"
               className="aspect-[0.94] w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
             />
